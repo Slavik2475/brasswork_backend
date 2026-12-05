@@ -130,9 +130,7 @@ def create_app(
         rule: Optional[str] = None,
         limit: int = Query(default=500, ge=1, le=2000),
     ):
-        decided = {
-            row["application_id"]: row["decision"] for row in db.all_decisions(connection)
-        }
+        decided = {row["application_id"]: row for row in db.all_decisions(connection)}
         needle = q.strip().lower()
         results = []
         for application_id, draft in drafts.items():
@@ -161,9 +159,10 @@ def create_app(
                 continue
 
             current = decided.get(application_id)
-            if decision == "none" and current:
+            current_decision = current["decision"] if current else None
+            if decision == "none" and current_decision:
                 continue
-            if decision and decision != "none" and current != decision:
+            if decision and decision != "none" and current_decision != decision:
                 continue
 
             if area and area not in areas:
@@ -183,7 +182,9 @@ def create_app(
                     "areas": areas,
                     "needs_review": bool(draft.get("needs_review")),
                     "tags": draft.get("tags", []),
-                    "decision": current,
+                    "decision": current_decision,
+                    "decided_at": current["decided_at"] if current else None,
+                    "decided_by": current["decided_by"] if current else None,
                     "submitted_at": application.get("submitted_at", ""),
                 }
             )
