@@ -18,6 +18,8 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 from pipeline import draft as drafting
 from pipeline import offline_draft
 from pipeline.loader import load_jsonl
@@ -282,6 +284,7 @@ def render(mode, model, rows, metrics, stability_metrics, latencies, sample_path
 
 def main(argv=None) -> int:
     args = parse_args(argv)
+    load_dotenv()
     sample = load_jsonl(Path(args.sample))
     if not sample:
         sys.stderr.write(f"error: no rows in {args.sample}\n")

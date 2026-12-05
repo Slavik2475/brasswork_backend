@@ -15,6 +15,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 from . import draft as drafting
 from . import offline_draft, rules, writers
 from .loader import load_lines
@@ -217,6 +219,9 @@ def _age_band(applicant: dict, as_of: date):
 
 def main(argv=None) -> int:
     args = parse_args(argv)
+    # A .env next to the repository root or the working directory is honoured;
+    # real environment variables still win over the file.
+    load_dotenv()
     input_dir = Path(args.input).expanduser()
     output_dir = Path(args.output).expanduser()
 

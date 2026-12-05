@@ -49,9 +49,22 @@ python -m pipeline.run --input data --output output --offline
 python -m pipeline.run --input data --output output
 ```
 
-The second form reads `LLM_BASE_URL`, `LLM_MODEL` and `LLM_API_KEY` (copy
-`.env.example` to `.env`; `.env` is git-ignored). `LLM_BASE_URL` is the base of
-an OpenAI-compatible API — `/chat/completions` is appended unless present.
+The second form reads `LLM_BASE_URL`, `LLM_MODEL` and `LLM_API_KEY` from the
+environment or from a `.env` next to this file (`.env` is git-ignored; real
+environment variables win). `LLM_BASE_URL` is the base of an OpenAI-compatible
+API — `/chat/completions` is appended unless present.
+
+Groq works as-is:
+
+```
+LLM_BASE_URL=https://api.groq.com/openai/v1
+LLM_MODEL=openai/gpt-oss-120b     # or openai/gpt-oss-20b for speed
+LLM_API_KEY=gsk_...               # from console.groq.com/keys
+```
+
+Groq retired the older `llama-3.3-70b-versatile` and `llama-3.1-8b-instant` ids
+for Free and Developer plans on 16 August 2026, so use a current id from
+`console.groq.com/docs/models`.
 
 Output, always all four files:
 
