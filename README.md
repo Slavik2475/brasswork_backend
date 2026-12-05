@@ -111,6 +111,44 @@ Decisions are `book_induction`, `request_info` or `decline`; declining requires
 a reason. Every save appends to `decision_history`. The draft is never edited and
 never exported as a decision.
 
+## Deploy on Render
+
+The project runs as two Render services: this repository (the API) and
+`brasswork_frontend` (the static review page). `render.yaml` in each repository
+defines them; the manual equivalent is:
+
+| Setting | Value |
+| --- | --- |
+| Type | Web Service, runtime Python 3 |
+| Root Directory | `backend` |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `uvicorn api.asgi:app --host 0.0.0.0 --port $PORT` |
+| Health Check Path | `/api/health` |
+
+Environment variables beyond the model settings:
+
+| Key | Example value | Purpose |
+| --- | --- | --- |
+| `PYTHON_VERSION` | `3.12.7` | pin the runtime |
+| `ALLOWED_ORIGINS` | `https://brasswork-frontend.onrender.com` | CORS origins for the review page, comma-separated |
+| `DB_PATH` | `var/review.db` or `/var/data/review.db` | decisions database |
+| `OUTPUT_DIR` | `output` | pipeline output (default) |
+| `INPUT_DIR` | `data` | supplied applications (default) |
+| `LLM_BASE_URL` | `https://api.groq.com/openai/v1` | model endpoint |
+| `LLM_MODEL` | `openai/gpt-oss-120b` | model id |
+| `LLM_API_KEY` | `gsk_...` | set in the dashboard only, never in git |
+
+Two things to know about the free instance type:
+
+- **The disk is ephemeral.** Decisions recorded in the app are lost on every
+  deploy or restart. For a real review session, use a paid instance and add a
+  disk mounted at `/var/data`, then set `DB_PATH=/var/data/review.db`.
+- **It sleeps** after 15 minutes idle, so the first request after a pause takes
+  roughly 30 seconds.
+
+The service has no authentication: `output/` and the review page contain
+applicant data, so keep the URL to yourself.
+
 ## Evaluation
 
 ```bash
