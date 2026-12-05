@@ -1,0 +1,4 @@
+line_number,application_id,reason
+38,APP-99744,no usable email or phone: one contact route is required
+116,APP-99745,no requested areas
+156,,malformed JSON: Expecting property name enclosed in double quotes (line 1 column 351)

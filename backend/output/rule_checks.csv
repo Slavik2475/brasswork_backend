@@ -1,0 +1,963 @@
+application_id,area_id,check,result,detail
+APP-10522,METAL,age,pass,"age 19 on 2026-12-01, minimum 18 (date of birth 2007-09-07)"
+APP-10522,METAL,area_open,pass,area is open
+APP-10522,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-10522,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-10908,TEXT,age,pass,"age 21 on 2026-12-01, minimum 12 (date of birth 2005-08-24)"
+APP-10908,TEXT,area_open,pass,area is open
+APP-10908,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-10908,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-11347,TEXT,age,pass,"age 43 on 2026-12-01, minimum 12 (date of birth 1983-02-24)"
+APP-11347,TEXT,area_open,pass,area is open
+APP-11347,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-11347,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-11497,ELEC,age,pass,"age 34 on 2026-12-01, minimum 12 (date of birth 1992-06-06)"
+APP-11497,ELEC,area_open,pass,area is open
+APP-11497,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-11497,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-12325,WOOD,age,fail,"age 14 on 2026-12-01, minimum 16 (date of birth 2012-05-25); under 18, no guardian details on file"
+APP-12325,WOOD,area_open,pass,area is open
+APP-12325,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-12325,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-13296,METAL,age,pass,"age 46 on 2026-12-01, minimum 18 (date of birth 1980-07-15)"
+APP-13296,METAL,area_open,pass,area is open
+APP-13296,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-13296,METAL,induction,pass,IND-METAL completed 2026-03-31
+APP-13296,TEXT,age,pass,"age 46 on 2026-12-01, minimum 12 (date of birth 1980-07-15)"
+APP-13296,TEXT,area_open,pass,area is open
+APP-13296,TEXT,availability,pass,best overlap 180 min with the area's open slots
+APP-13296,TEXT,induction,fail,no induction for this area; IND-TEXT needed
+APP-13401,WOOD,age,pass,"age 54 on 2026-12-01, minimum 16 (date of birth 1972-09-01)"
+APP-13401,WOOD,area_open,pass,area is open
+APP-13401,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-13401,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-13921,WOOD,age,pass,"age 44 on 2026-12-01, minimum 16 (date of birth 1982-02-10)"
+APP-13921,WOOD,area_open,pass,area is open
+APP-13921,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-13921,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-14215,PRINT3D,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-06-13)"
+APP-14215,PRINT3D,area_open,pass,area is open
+APP-14215,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-14215,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-14506,METAL,age,pass,"age 38 on 2026-12-01, minimum 18 (date of birth 1988-04-26)"
+APP-14506,METAL,area_open,pass,area is open
+APP-14506,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-14506,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-14506,TEXT,age,pass,"age 38 on 2026-12-01, minimum 12 (date of birth 1988-04-26)"
+APP-14506,TEXT,area_open,pass,area is open
+APP-14506,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-14506,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-14580,TEXT,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-08-18)"
+APP-14580,TEXT,area_open,pass,area is open
+APP-14580,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-14580,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-15030,ELEC,age,pass,"age 39 on 2026-12-01, minimum 12 (date of birth 1987-10-14)"
+APP-15030,ELEC,area_open,pass,area is open
+APP-15030,ELEC,availability,pass,best overlap 60 min with the area's open slots
+APP-15030,ELEC,induction,fail,no induction for this area; IND-ELEC needed
+APP-15030,WOOD,age,pass,"age 39 on 2026-12-01, minimum 16 (date of birth 1987-10-14)"
+APP-15030,WOOD,area_open,pass,area is open
+APP-15030,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-15030,WOOD,induction,pass,IND-WOOD completed 2026-05-13
+APP-15180,PRINT3D,age,pass,"age 22 on 2026-12-01, minimum 12 (date of birth 2004-05-18)"
+APP-15180,PRINT3D,area_open,pass,area is open
+APP-15180,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-15180,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-15314,ELEC,age,pass,"age 21 on 2026-12-01, minimum 12 (date of birth 2005-04-16)"
+APP-15314,ELEC,area_open,pass,area is open
+APP-15314,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-15314,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-15520,METAL,age,pass,"age 55 on 2026-12-01, minimum 18 (date of birth 1971-08-12)"
+APP-15520,METAL,area_open,pass,area is open
+APP-15520,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-15520,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-15574,PRINT3D,age,pass,"age 48 on 2026-12-01, minimum 12 (date of birth 1978-05-20)"
+APP-15574,PRINT3D,area_open,pass,area is open
+APP-15574,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-15574,PRINT3D,induction,fail,no induction for this area; IND-PRINT needed
+APP-15574,WOOD,age,pass,"age 48 on 2026-12-01, minimum 16 (date of birth 1978-05-20)"
+APP-15574,WOOD,area_open,pass,area is open
+APP-15574,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-15574,WOOD,induction,pass,IND-WOOD completed 2026-06-23
+APP-16095,ELEC,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-07-23)"
+APP-16095,ELEC,area_open,pass,area is open
+APP-16095,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-16095,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-16126,ELEC,age,pass,"age 44 on 2026-12-01, minimum 12 (date of birth 1982-02-10)"
+APP-16126,ELEC,area_open,pass,area is open
+APP-16126,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-16126,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-16140,ELEC,age,pass,"age 33 on 2026-12-01, minimum 12 (date of birth 1993-10-12)"
+APP-16140,ELEC,area_open,pass,area is open
+APP-16140,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-16140,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-16273,ELEC,age,pass,"age 51 on 2026-12-01, minimum 12 (date of birth 1975-05-22)"
+APP-16273,ELEC,area_open,pass,area is open
+APP-16273,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-16273,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-16687,ELEC,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-04-12)"
+APP-16687,ELEC,area_open,pass,area is open
+APP-16687,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-16687,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-18240,ELEC,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-06-02)"
+APP-18240,ELEC,area_open,pass,area is open
+APP-18240,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-18240,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-18352,ELEC,age,pass,"age 20 on 2026-12-01, minimum 12 (date of birth 2006-08-25)"
+APP-18352,ELEC,area_open,pass,area is open
+APP-18352,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-18352,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-19292,METAL,age,pass,"age 47 on 2026-12-01, minimum 18 (date of birth 1979-08-03)"
+APP-19292,METAL,area_open,pass,area is open
+APP-19292,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-19292,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-19795,ELEC,age,pass,"age 46 on 2026-12-01, minimum 12 (date of birth 1980-04-06)"
+APP-19795,ELEC,area_open,pass,area is open
+APP-19795,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-19795,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-20335,PRINT3D,age,pass,"age 27 on 2026-12-01, minimum 12 (date of birth 1999-08-16)"
+APP-20335,PRINT3D,area_open,pass,area is open
+APP-20335,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-20335,PRINT3D,induction,pass,IND-PRINT completed 2026-03-17
+APP-20679,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-05-27)"
+APP-20679,ELEC,area_open,pass,area is open
+APP-20679,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-20679,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-23813,TEXT,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-09-04)"
+APP-23813,TEXT,area_open,pass,area is open
+APP-23813,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-23813,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-23997,ELEC,age,pass,"age 42 on 2026-12-01, minimum 12 (date of birth 1984-11-05)"
+APP-23997,ELEC,area_open,pass,area is open
+APP-23997,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-23997,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-24305,ELEC,age,pass,"age 36 on 2026-12-01, minimum 12 (date of birth 1990-06-12)"
+APP-24305,ELEC,area_open,pass,area is open
+APP-24305,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-24305,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-24484,ELEC,age,pass,"age 29 on 2026-12-01, minimum 12 (date of birth 1997-05-29)"
+APP-24484,ELEC,area_open,pass,area is open
+APP-24484,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-24484,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-24485,ELEC,age,pass,"age 31 on 2026-12-01, minimum 12 (date of birth 1995-03-07)"
+APP-24485,ELEC,area_open,pass,area is open
+APP-24485,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-24485,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-24485,WOOD,age,pass,"age 31 on 2026-12-01, minimum 16 (date of birth 1995-03-07)"
+APP-24485,WOOD,area_open,pass,area is open
+APP-24485,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-24485,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-25065,TEXT,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-03-21)"
+APP-25065,TEXT,area_open,pass,area is open
+APP-25065,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-25065,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-25710,WOOD,age,pass,"age 41 on 2026-12-01, minimum 16 (date of birth 1985-10-05)"
+APP-25710,WOOD,area_open,pass,area is open
+APP-25710,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-25710,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-26720,METAL,age,pass,"age 49 on 2026-12-01, minimum 18 (date of birth 1977-05-09)"
+APP-26720,METAL,area_open,pass,area is open
+APP-26720,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-26720,METAL,induction,pass,IND-METAL completed 2026-08-03
+APP-27262,ELEC,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-05-06)"
+APP-27262,ELEC,area_open,pass,area is open
+APP-27262,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-27262,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-27448,METAL,age,pass,"age 43 on 2026-12-01, minimum 18 (date of birth 1983-05-23)"
+APP-27448,METAL,area_open,pass,area is open
+APP-27448,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-27448,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-27607,ELEC,age,pass,"age 35 on 2026-12-01, minimum 12 (date of birth 1991-08-03)"
+APP-27607,ELEC,area_open,pass,area is open
+APP-27607,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-27607,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-28015,METAL,age,pass,"age 30 on 2026-12-01, minimum 18 (date of birth 1996-04-19)"
+APP-28015,METAL,area_open,pass,area is open
+APP-28015,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-28015,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-28834,WOOD,age,pass,"age 53 on 2026-12-01, minimum 16 (date of birth 1973-05-14)"
+APP-28834,WOOD,area_open,pass,area is open
+APP-28834,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-28834,WOOD,induction,pass,IND-WOOD completed 2026-11-04
+APP-29403,PRINT3D,age,pass,"age 26 on 2026-12-01, minimum 12 (date of birth 2000-11-09)"
+APP-29403,PRINT3D,area_open,pass,area is open
+APP-29403,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-29403,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-29769,TEXT,age,pass,"age 36 on 2026-12-01, minimum 12 (date of birth 1990-06-15)"
+APP-29769,TEXT,area_open,pass,area is open
+APP-29769,TEXT,availability,pass,best overlap 90 min with the area's open slots
+APP-29769,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-30240,ELEC,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-07-03)"
+APP-30240,ELEC,area_open,pass,area is open
+APP-30240,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-30240,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-30327,ELEC,age,pass,"age 46 on 2026-12-01, minimum 12 (date of birth 1980-08-08)"
+APP-30327,ELEC,area_open,pass,area is open
+APP-30327,ELEC,availability,pass,best overlap 60 min with the area's open slots
+APP-30327,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-30327,WOOD,age,pass,"age 46 on 2026-12-01, minimum 16 (date of birth 1980-08-08)"
+APP-30327,WOOD,area_open,pass,area is open
+APP-30327,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-30327,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-30954,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-09-10)"
+APP-30954,ELEC,area_open,pass,area is open
+APP-30954,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-30954,ELEC,induction,pass,IND-ELEC completed 2026-05-27
+APP-32569,METAL,age,pass,"age 55 on 2026-12-01, minimum 18 (date of birth 1971-05-06)"
+APP-32569,METAL,area_open,pass,area is open
+APP-32569,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-32569,METAL,induction,fail,no induction for this area; IND-METAL needed
+APP-32569,TEXT,age,pass,"age 55 on 2026-12-01, minimum 12 (date of birth 1971-05-06)"
+APP-32569,TEXT,area_open,pass,area is open
+APP-32569,TEXT,availability,pass,best overlap 180 min with the area's open slots
+APP-32569,TEXT,induction,pass,IND-TEXT completed 2026-03-16
+APP-32812,PRINT3D,age,pass,"age 37 on 2026-12-01, minimum 12 (date of birth 1989-04-01)"
+APP-32812,PRINT3D,area_open,pass,area is open
+APP-32812,PRINT3D,availability,fail,best overlap 0 min; at least 60 min is needed
+APP-32812,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-32866,METAL,age,pass,"age 28 on 2026-12-01, minimum 18 (date of birth 1998-09-28)"
+APP-32866,METAL,area_open,pass,area is open
+APP-32866,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-32866,METAL,induction,pass,IND-METAL completed 2026-04-30
+APP-33641,ELEC,age,pass,"age 35 on 2026-12-01, minimum 12 (date of birth 1991-05-10)"
+APP-33641,ELEC,area_open,pass,area is open
+APP-33641,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-33641,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-33641,ROBOTICS,area_open,unclear,"area 'ROBOTICS' is not in areas.json, so its slots and age limits are unknown"
+APP-33857,METAL,age,pass,"age 33 on 2026-12-01, minimum 18 (date of birth 1993-08-08)"
+APP-33857,METAL,area_open,pass,area is open
+APP-33857,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-33857,METAL,induction,pass,IND-METAL completed 2026-07-18
+APP-33860,PRINT3D,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-09-27)"
+APP-33860,PRINT3D,area_open,pass,area is open
+APP-33860,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-33860,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-34784,ELEC,age,pass,"age 44 on 2026-12-01, minimum 12 (date of birth 1982-09-24)"
+APP-34784,ELEC,area_open,pass,area is open
+APP-34784,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-34784,ELEC,induction,pass,IND-ELEC completed 2026-10-11
+APP-34826,ELEC,age,pass,"age 30 on 2026-12-01, minimum 12 (date of birth 1996-06-13)"
+APP-34826,ELEC,area_open,pass,area is open
+APP-34826,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-34826,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-34913,WOOD,age,pass,"age 29 on 2026-12-01, minimum 16 (date of birth 1997-10-27)"
+APP-34913,WOOD,area_open,pass,area is open
+APP-34913,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-34913,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-35292,ELEC,age,pass,"age 20 on 2026-12-01, minimum 12 (date of birth 2006-03-03)"
+APP-35292,ELEC,area_open,pass,area is open
+APP-35292,ELEC,availability,pass,best overlap 60 min with the area's open slots
+APP-35292,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-35292,METAL,age,pass,"age 20 on 2026-12-01, minimum 18 (date of birth 2006-03-03)"
+APP-35292,METAL,area_open,pass,area is open
+APP-35292,METAL,availability,pass,best overlap 60 min with the area's open slots
+APP-35292,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-36644,WOOD,age,pass,"age 51 on 2026-12-01, minimum 16 (date of birth 1975-06-08)"
+APP-36644,WOOD,area_open,pass,area is open
+APP-36644,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-36644,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-36701,ELEC,age,pass,"age 33 on 2026-12-01, minimum 12 (date of birth 1993-10-21)"
+APP-36701,ELEC,area_open,pass,area is open
+APP-36701,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-36701,ELEC,induction,pass,IND-ELEC completed 2026-10-05
+APP-36771,TEXT,age,pass,"age 37 on 2026-12-01, minimum 12 (date of birth 1989-08-05)"
+APP-36771,TEXT,area_open,pass,area is open
+APP-36771,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-36771,TEXT,induction,pass,IND-TEXT completed 2026-08-13
+APP-36771,WOOD,age,pass,"age 37 on 2026-12-01, minimum 16 (date of birth 1989-08-05)"
+APP-36771,WOOD,area_open,pass,area is open
+APP-36771,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-36771,WOOD,induction,fail,no induction for this area; IND-WOOD needed
+APP-37559,ELEC,age,pass,"age 53 on 2026-12-01, minimum 12 (date of birth 1973-02-10)"
+APP-37559,ELEC,area_open,pass,area is open
+APP-37559,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-37559,ELEC,induction,pass,IND-ELEC completed 2026-11-08
+APP-38182,ELEC,age,pass,"age 46 on 2026-12-01, minimum 12 (date of birth 1980-10-25)"
+APP-38182,ELEC,area_open,pass,area is open
+APP-38182,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-38182,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-38182,WOOD,age,pass,"age 46 on 2026-12-01, minimum 16 (date of birth 1980-10-25)"
+APP-38182,WOOD,area_open,pass,area is open
+APP-38182,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-38182,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-38531,PRINT3D,age,pass,"age 21 on 2026-12-01, minimum 12 (date of birth 2005-02-06)"
+APP-38531,PRINT3D,area_open,pass,area is open
+APP-38531,PRINT3D,availability,pass,best overlap 60 min with the area's open slots
+APP-38531,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-38934,PRINT3D,age,pass,"age 51 on 2026-12-01, minimum 12 (date of birth 1975-10-02)"
+APP-38934,PRINT3D,area_open,pass,area is open
+APP-38934,PRINT3D,availability,pass,best overlap 90 min with the area's open slots
+APP-38934,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-39691,TEXT,age,pass,"age 36 on 2026-12-01, minimum 12 (date of birth 1990-08-11)"
+APP-39691,TEXT,area_open,pass,area is open
+APP-39691,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-39691,TEXT,induction,pass,IND-TEXT completed 2026-06-16
+APP-39715,ELEC,age,pass,"age 40 on 2026-12-01, minimum 12 (date of birth 1986-06-15)"
+APP-39715,ELEC,area_open,pass,area is open
+APP-39715,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-39715,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-40318,TEXT,age,pass,"age 31 on 2026-12-01, minimum 12 (date of birth 1995-07-13)"
+APP-40318,TEXT,area_open,pass,area is open
+APP-40318,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-40318,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-40355,ELEC,age,pass,"age 30 on 2026-12-01, minimum 12 (date of birth 1996-02-05)"
+APP-40355,ELEC,area_open,pass,area is open
+APP-40355,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-40355,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-41164,TEXT,age,pass,"age 44 on 2026-12-01, minimum 12 (date of birth 1982-09-27)"
+APP-41164,TEXT,area_open,pass,area is open
+APP-41164,TEXT,availability,pass,best overlap 90 min with the area's open slots
+APP-41164,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-41240,PRINT3D,age,pass,"age 26 on 2026-12-01, minimum 12 (date of birth 2000-02-21)"
+APP-41240,PRINT3D,area_open,pass,area is open
+APP-41240,PRINT3D,availability,pass,best overlap 150 min with the area's open slots
+APP-41240,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-41327,PRINT3D,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-04-02)"
+APP-41327,PRINT3D,area_open,pass,area is open
+APP-41327,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-41327,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-41928,TEXT,age,pass,"age 39 on 2026-12-01, minimum 12 (date of birth 1987-03-19)"
+APP-41928,TEXT,area_open,pass,area is open
+APP-41928,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-41928,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-42171,WOOD,age,pass,"age 48 on 2026-12-01, minimum 16 (date of birth 1978-06-08)"
+APP-42171,WOOD,area_open,pass,area is open
+APP-42171,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-42171,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-42211,PRINT3D,age,pass,"age 43 on 2026-12-01, minimum 12 (date of birth 1983-10-05)"
+APP-42211,PRINT3D,area_open,pass,area is open
+APP-42211,PRINT3D,availability,pass,best overlap 150 min with the area's open slots
+APP-42211,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-43224,ELEC,age,pass,"age 49 on 2026-12-01, minimum 12 (date of birth 1977-10-24)"
+APP-43224,ELEC,area_open,pass,area is open
+APP-43224,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-43224,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-43448,METAL,age,pass,"age 33 on 2026-12-01, minimum 18 (date of birth 1993-11-04)"
+APP-43448,METAL,area_open,pass,area is open
+APP-43448,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-43448,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-43745,ELEC,age,pass,"age 32 on 2026-12-01, minimum 12 (date of birth 1994-10-12)"
+APP-43745,ELEC,area_open,pass,area is open
+APP-43745,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-43745,ELEC,induction,pass,IND-ELEC completed 2026-07-01
+APP-44419,ELEC,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-10-24)"
+APP-44419,ELEC,area_open,pass,area is open
+APP-44419,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-44419,ELEC,induction,pass,IND-ELEC completed 2026-05-21
+APP-45073,ELEC,age,pass,"age 15 on 2026-12-01, minimum 12 (date of birth 2011-04-07); stated age 19 does not match the date of birth, the date of birth was used; under 16, no guardian details on file"
+APP-45073,ELEC,area_open,pass,area is open
+APP-45073,ELEC,availability,pass,best overlap 60 min with the area's open slots
+APP-45073,ELEC,induction,pass,IND-ELEC completed 2026-05-15
+APP-45161,WOOD,age,pass,"age 49 on 2026-12-01, minimum 16 (date of birth 1977-05-23)"
+APP-45161,WOOD,area_open,pass,area is open
+APP-45161,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-45161,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-45418,METAL,age,pass,"age 22 on 2026-12-01, minimum 18 (date of birth 2004-09-02)"
+APP-45418,METAL,area_open,pass,area is open
+APP-45418,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-45418,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-45688,WOOD,age,pass,"age 40 on 2026-12-01, minimum 16 (date of birth 1986-10-15)"
+APP-45688,WOOD,area_open,pass,area is open
+APP-45688,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-45688,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-46201,TEXT,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-08-30)"
+APP-46201,TEXT,area_open,pass,area is open
+APP-46201,TEXT,availability,pass,best overlap 180 min with the area's open slots
+APP-46201,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-48805,ELEC,age,pass,"age 35 on 2026-12-01, minimum 12 (date of birth 1991-10-14)"
+APP-48805,ELEC,area_open,pass,area is open
+APP-48805,ELEC,availability,unclear,applicant has no timezone
+APP-48805,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-48812,ELEC,age,pass,"age 50 on 2026-12-01, minimum 12 (date of birth 1976-03-16)"
+APP-48812,ELEC,area_open,pass,area is open
+APP-48812,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-48812,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-49153,ELEC,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-09-02)"
+APP-49153,ELEC,area_open,pass,area is open
+APP-49153,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-49153,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-50106,ELEC,age,pass,"age 44 on 2026-12-01, minimum 12 (date of birth 1982-04-05)"
+APP-50106,ELEC,area_open,pass,area is open
+APP-50106,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-50106,ELEC,induction,pass,IND-ELEC completed 2026-07-24
+APP-50133,METAL,age,pass,"age 51 on 2026-12-01, minimum 18 (date of birth 1975-10-09)"
+APP-50133,METAL,area_open,pass,area is open
+APP-50133,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-50133,METAL,induction,pass,IND-METAL completed 2026-07-10
+APP-50390,ELEC,age,pass,"age 29 on 2026-12-01, minimum 12 (date of birth 1997-05-03)"
+APP-50390,ELEC,area_open,pass,area is open
+APP-50390,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-50390,ELEC,induction,pass,IND-ELEC completed 2026-06-03
+APP-50390,TEXT,age,pass,"age 29 on 2026-12-01, minimum 12 (date of birth 1997-05-03)"
+APP-50390,TEXT,area_open,pass,area is open
+APP-50390,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-50390,TEXT,induction,fail,no induction for this area; IND-TEXT needed
+APP-51489,ELEC,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-04-21)"
+APP-51489,ELEC,area_open,pass,area is open
+APP-51489,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-51489,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-52059,WOOD,age,pass,"age 37 on 2026-12-01, minimum 16 (date of birth 1989-09-21)"
+APP-52059,WOOD,area_open,pass,area is open
+APP-52059,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-52059,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-52161,ELEC,age,pass,"age 20 on 2026-12-01, minimum 12 (date of birth 2006-05-03)"
+APP-52161,ELEC,area_open,pass,area is open
+APP-52161,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-52161,ELEC,induction,fail,no induction for this area; IND-ELEC needed
+APP-52161,TEXT,age,pass,"age 20 on 2026-12-01, minimum 12 (date of birth 2006-05-03)"
+APP-52161,TEXT,area_open,pass,area is open
+APP-52161,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-52161,TEXT,induction,pass,IND-TEXT completed 2026-08-15
+APP-52200,METAL,age,pass,"age 28 on 2026-12-01, minimum 18 (date of birth 1998-02-12)"
+APP-52200,METAL,area_open,pass,area is open
+APP-52200,METAL,availability,pass,best overlap 60 min with the area's open slots
+APP-52200,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-52206,TEXT,age,pass,"age 25 on 2026-12-01, minimum 12 (date of birth 2001-11-10)"
+APP-52206,TEXT,area_open,pass,area is open
+APP-52206,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-52206,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-52262,ELEC,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-11-17)"
+APP-52262,ELEC,area_open,pass,area is open
+APP-52262,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-52262,ELEC,induction,pass,IND-ELEC completed 2026-06-03
+APP-52397,ELEC,age,pass,"age 35 on 2026-12-01, minimum 12 (date of birth 1991-03-04)"
+APP-52397,ELEC,area_open,pass,area is open
+APP-52397,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-52397,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-52647,PRINT3D,age,pass,"age 32 on 2026-12-01, minimum 12 (date of birth 1994-03-22)"
+APP-52647,PRINT3D,area_open,pass,area is open
+APP-52647,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-52647,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-52651,ELEC,age,pass,"age 48 on 2026-12-01, minimum 12 (date of birth 1978-04-01)"
+APP-52651,ELEC,area_open,pass,area is open
+APP-52651,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-52651,ELEC,induction,pass,IND-ELEC completed 2026-08-26
+APP-52884,METAL,age,pass,"age 20 on 2026-12-01, minimum 18 (date of birth 2006-04-09)"
+APP-52884,METAL,area_open,pass,area is open
+APP-52884,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-52884,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-53833,ELEC,age,pass,"age 32 on 2026-12-01, minimum 12 (date of birth 1994-07-18)"
+APP-53833,ELEC,area_open,pass,area is open
+APP-53833,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-53833,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-54435,METAL,age,pass,"age 47 on 2026-12-01, minimum 18 (date of birth 1979-02-20)"
+APP-54435,METAL,area_open,pass,area is open
+APP-54435,METAL,availability,pass,best overlap 180 min with the area's open slots
+APP-54435,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-54708,WOOD,age,pass,"age 38 on 2026-12-01, minimum 16 (date of birth 1988-10-02)"
+APP-54708,WOOD,area_open,pass,area is open
+APP-54708,WOOD,availability,pass,best overlap 90 min with the area's open slots
+APP-54708,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-55139,PRINT3D,age,pass,"age 34 on 2026-12-01, minimum 12 (date of birth 1992-02-16)"
+APP-55139,PRINT3D,area_open,pass,area is open
+APP-55139,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-55139,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-55139,WOOD,age,pass,"age 34 on 2026-12-01, minimum 16 (date of birth 1992-02-16)"
+APP-55139,WOOD,area_open,pass,area is open
+APP-55139,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-55139,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-55149,TEXT,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-10-11)"
+APP-55149,TEXT,area_open,pass,area is open
+APP-55149,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-55149,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-55600,TEXT,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-11-18)"
+APP-55600,TEXT,area_open,pass,area is open
+APP-55600,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-55600,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-55600,WOOD,age,pass,"age 47 on 2026-12-01, minimum 16 (date of birth 1979-11-18)"
+APP-55600,WOOD,area_open,pass,area is open
+APP-55600,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-55600,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-56378,ELEC,age,pass,"age 48 on 2026-12-01, minimum 12 (date of birth 1978-10-09)"
+APP-56378,ELEC,area_open,pass,area is open
+APP-56378,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-56378,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-56644,ELEC,age,pass,"age 43 on 2026-12-01, minimum 12 (date of birth 1983-09-09)"
+APP-56644,ELEC,area_open,pass,area is open
+APP-56644,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-56644,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-57681,ELEC,age,pass,"age 34 on 2026-12-01, minimum 12 (date of birth 1992-02-25)"
+APP-57681,ELEC,area_open,pass,area is open
+APP-57681,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-57681,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-58016,WOOD,age,pass,"age 47 on 2026-12-01, minimum 16 (date of birth 1979-08-23)"
+APP-58016,WOOD,area_open,pass,area is open
+APP-58016,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-58016,WOOD,induction,pass,IND-WOOD completed 2026-04-21
+APP-58709,ELEC,age,pass,"age 22 on 2026-12-01, minimum 12 (date of birth 2004-08-24)"
+APP-58709,ELEC,area_open,pass,area is open
+APP-58709,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-58709,ELEC,induction,pass,IND-ELEC completed 2026-07-13
+APP-58814,ELEC,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-08-02)"
+APP-58814,ELEC,area_open,pass,area is open
+APP-58814,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-58814,ELEC,induction,pass,IND-ELEC completed 2026-10-18
+APP-58814,TEXT,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-08-02)"
+APP-58814,TEXT,area_open,pass,area is open
+APP-58814,TEXT,availability,pass,best overlap 90 min with the area's open slots
+APP-58814,TEXT,induction,fail,no induction for this area; IND-TEXT needed
+APP-58848,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-08-16)"
+APP-58848,ELEC,area_open,pass,area is open
+APP-58848,ELEC,availability,fail,best overlap 0 min; at least 60 min is needed
+APP-58848,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-59516,ELEC,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-11-09)"
+APP-59516,ELEC,area_open,pass,area is open
+APP-59516,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-59516,ELEC,induction,pass,IND-ELEC completed 2025-12-10
+APP-59520,METAL,age,pass,"age 37 on 2026-12-01, minimum 18 (date of birth 1989-06-22)"
+APP-59520,METAL,area_open,pass,area is open
+APP-59520,METAL,availability,pass,best overlap 180 min with the area's open slots
+APP-59520,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-59520,PRINT3D,age,pass,"age 37 on 2026-12-01, minimum 12 (date of birth 1989-06-22)"
+APP-59520,PRINT3D,area_open,pass,area is open
+APP-59520,PRINT3D,availability,pass,best overlap 90 min with the area's open slots
+APP-59520,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-59875,PRINT3D,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-02-08)"
+APP-59875,PRINT3D,area_open,pass,area is open
+APP-59875,PRINT3D,availability,pass,best overlap 150 min with the area's open slots
+APP-59875,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-59875,WOOD,age,pass,"age 45 on 2026-12-01, minimum 16 (date of birth 1981-02-08)"
+APP-59875,WOOD,area_open,pass,area is open
+APP-59875,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-59875,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-59991,ELEC,age,pass,"age 50 on 2026-12-01, minimum 12 (date of birth 1976-04-11)"
+APP-59991,ELEC,area_open,pass,area is open
+APP-59991,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-59991,ELEC,induction,pass,IND-ELEC completed 2026-08-19
+APP-60087,ELEC,age,pass,"age 37 on 2026-12-01, minimum 12 (date of birth 1989-10-25)"
+APP-60087,ELEC,area_open,pass,area is open
+APP-60087,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-60087,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-60622,METAL,age,pass,"age 24 on 2026-12-01, minimum 18 (date of birth 2002-05-30)"
+APP-60622,METAL,area_open,pass,area is open
+APP-60622,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-60622,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-61010,ELEC,age,pass,"age 40 on 2026-12-01, minimum 12 (date of birth 1986-09-02)"
+APP-61010,ELEC,area_open,pass,area is open
+APP-61010,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-61010,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-61534,WOOD,age,pass,"age 42 on 2026-12-01, minimum 16 (date of birth 1984-10-06)"
+APP-61534,WOOD,area_open,pass,area is open
+APP-61534,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-61534,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-62005,PRINT3D,age,pass,"age 20 on 2026-12-01, minimum 12 (date of birth 2006-11-02)"
+APP-62005,PRINT3D,area_open,pass,area is open
+APP-62005,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-62005,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-62259,ELEC,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-05-11)"
+APP-62259,ELEC,area_open,pass,area is open
+APP-62259,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-62259,ELEC,induction,fail,no induction for this area; IND-ELEC needed
+APP-62259,TEXT,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-05-11)"
+APP-62259,TEXT,area_open,pass,area is open
+APP-62259,TEXT,availability,pass,best overlap 180 min with the area's open slots
+APP-62259,TEXT,induction,pass,IND-TEXT completed 2026-03-18
+APP-62513,TEXT,age,pass,"age 48 on 2026-12-01, minimum 12 (date of birth 1978-03-24)"
+APP-62513,TEXT,area_open,pass,area is open
+APP-62513,TEXT,availability,unclear,applicant has no timezone; applicant notes: 'weekday evenings'
+APP-62513,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-62653,ELEC,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-10-01)"
+APP-62653,ELEC,area_open,pass,area is open
+APP-62653,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-62653,ELEC,induction,pass,IND-ELEC completed 2026-06-24
+APP-62677,PRINT3D,age,pass,"age 15 on 2026-12-01, minimum 12 (date of birth 2011-03-23); under 16, guardian details on file"
+APP-62677,PRINT3D,area_open,pass,area is open
+APP-62677,PRINT3D,availability,pass,best overlap 90 min with the area's open slots
+APP-62677,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-63923,ELEC,age,pass,"age 25 on 2026-12-01, minimum 12 (date of birth 2001-07-21)"
+APP-63923,ELEC,area_open,pass,area is open
+APP-63923,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-63923,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-65114,ELEC,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-04-24)"
+APP-65114,ELEC,area_open,pass,area is open
+APP-65114,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-65114,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-65373,ELEC,age,pass,"age 32 on 2026-12-01, minimum 12 (date of birth 1994-10-12)"
+APP-65373,ELEC,area_open,pass,area is open
+APP-65373,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-65373,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-65488,ELEC,age,pass,"age 53 on 2026-12-01, minimum 12 (date of birth 1973-10-27)"
+APP-65488,ELEC,area_open,pass,area is open
+APP-65488,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-65488,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-65921,PRINT3D,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-09-01)"
+APP-65921,PRINT3D,area_open,pass,area is open
+APP-65921,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-65921,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-65921,TEXT,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-09-01)"
+APP-65921,TEXT,area_open,pass,area is open
+APP-65921,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-65921,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-66319,ELEC,age,pass,"age 24 on 2026-12-01, minimum 12 (date of birth 2002-09-11)"
+APP-66319,ELEC,area_open,pass,area is open
+APP-66319,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-66319,ELEC,induction,pass,IND-ELEC completed 2026-10-06
+APP-66664,METAL,age,pass,"age 41 on 2026-12-01, minimum 18 (date of birth 1985-02-25)"
+APP-66664,METAL,area_open,pass,area is open
+APP-66664,METAL,availability,pass,best overlap 180 min with the area's open slots
+APP-66664,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-66855,ELEC,age,pass,"age 19 on 2026-12-01, minimum 12 (date of birth 2007-06-03)"
+APP-66855,ELEC,area_open,pass,area is open
+APP-66855,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-66855,ELEC,induction,pass,IND-ELEC completed 2026-01-08
+APP-66886,METAL,age,pass,"age 22 on 2026-12-01, minimum 18 (date of birth 2004-03-11)"
+APP-66886,METAL,area_open,pass,area is open
+APP-66886,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-66886,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-66886,PRINT3D,age,pass,"age 22 on 2026-12-01, minimum 12 (date of birth 2004-03-11)"
+APP-66886,PRINT3D,area_open,pass,area is open
+APP-66886,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-66886,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-66903,ELEC,age,pass,"age 40 on 2026-12-01, minimum 12 (date of birth 1986-07-14)"
+APP-66903,ELEC,area_open,pass,area is open
+APP-66903,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-66903,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-66903,METAL,age,pass,"age 40 on 2026-12-01, minimum 18 (date of birth 1986-07-14)"
+APP-66903,METAL,area_open,pass,area is open
+APP-66903,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-66903,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-67169,ELEC,age,pass,"age 35 on 2026-12-01, minimum 12 (date of birth 1991-02-23)"
+APP-67169,ELEC,area_open,pass,area is open
+APP-67169,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-67169,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-67519,PRINT3D,age,pass,"age 51 on 2026-12-01, minimum 12 (date of birth 1975-04-06)"
+APP-67519,PRINT3D,area_open,pass,area is open
+APP-67519,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-67519,PRINT3D,induction,pass,IND-PRINT completed 2026-06-24
+APP-67519,TEXT,age,pass,"age 51 on 2026-12-01, minimum 12 (date of birth 1975-04-06)"
+APP-67519,TEXT,area_open,pass,area is open
+APP-67519,TEXT,availability,pass,best overlap 90 min with the area's open slots
+APP-67519,TEXT,induction,fail,no induction for this area; IND-TEXT needed
+APP-68489,ELEC,age,pass,"age 50 on 2026-12-01, minimum 12 (date of birth 1976-08-08)"
+APP-68489,ELEC,area_open,pass,area is open
+APP-68489,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-68489,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-68739,ELEC,age,pass,"age 46 on 2026-12-01, minimum 12 (date of birth 1980-09-19)"
+APP-68739,ELEC,area_open,pass,area is open
+APP-68739,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-68739,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-68760,ELEC,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-09-19)"
+APP-68760,ELEC,area_open,pass,area is open
+APP-68760,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-68760,ELEC,induction,pass,IND-ELEC completed 2026-05-07
+APP-68760,PRINT3D,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-09-19)"
+APP-68760,PRINT3D,area_open,pass,area is open
+APP-68760,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-68760,PRINT3D,induction,pass,IND-PRINT completed 2026-11-02
+APP-69137,METAL,age,pass,"age 46 on 2026-12-01, minimum 18 (date of birth 1980-03-11)"
+APP-69137,METAL,area_open,pass,area is open
+APP-69137,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-69137,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-69456,WOOD,age,pass,"age 48 on 2026-12-01, minimum 16 (date of birth 1978-03-30)"
+APP-69456,WOOD,area_open,pass,area is open
+APP-69456,WOOD,availability,pass,best overlap 60 min with the area's open slots
+APP-69456,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-69611,PRINT3D,age,pass,"age 27 on 2026-12-01, minimum 12 (date of birth 1999-09-06)"
+APP-69611,PRINT3D,area_open,pass,area is open
+APP-69611,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-69611,PRINT3D,induction,pass,IND-PRINT completed 2026-03-24
+APP-70417,WOOD,age,pass,"age 17 on 2026-12-01, minimum 16 (date of birth 2009-06-28); under 18, guardian details on file"
+APP-70417,WOOD,area_open,pass,area is open
+APP-70417,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-70417,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-70670,ELEC,age,pass,"age 19 on 2026-12-01, minimum 12 (date of birth 2007-06-10)"
+APP-70670,ELEC,area_open,pass,area is open
+APP-70670,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-70670,ELEC,induction,pass,IND-ELEC completed 2026-08-04
+APP-71737,ELEC,age,pass,"age 30 on 2026-12-01, minimum 12 (date of birth 1996-06-20)"
+APP-71737,ELEC,area_open,pass,area is open
+APP-71737,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-71737,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-72420,ELEC,age,pass,"age 49 on 2026-12-01, minimum 12 (date of birth 1977-02-22)"
+APP-72420,ELEC,area_open,pass,area is open
+APP-72420,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-72420,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-72578,ELEC,age,pass,"age 42 on 2026-12-01, minimum 12 (date of birth 1984-08-14)"
+APP-72578,ELEC,area_open,pass,area is open
+APP-72578,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-72578,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-72578,METAL,age,pass,"age 42 on 2026-12-01, minimum 18 (date of birth 1984-08-14)"
+APP-72578,METAL,area_open,pass,area is open
+APP-72578,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-72578,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-73207,WOOD,age,pass,"age 22 on 2026-12-01, minimum 16 (date of birth 2004-04-07)"
+APP-73207,WOOD,area_open,pass,area is open
+APP-73207,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-73207,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-73296,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-06-01)"
+APP-73296,ELEC,area_open,pass,area is open
+APP-73296,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-73296,ELEC,induction,pass,IND-ELEC completed 2026-03-19
+APP-73351,METAL,age,pass,"age 32 on 2026-12-01, minimum 18 (date of birth 1994-11-02)"
+APP-73351,METAL,area_open,pass,area is open
+APP-73351,METAL,availability,pass,best overlap 60 min with the area's open slots
+APP-73351,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-73741,ELEC,age,pass,"age 48 on 2026-12-01, minimum 12 (date of birth 1978-10-24)"
+APP-73741,ELEC,area_open,pass,area is open
+APP-73741,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-73741,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-73851,TEXT,age,pass,"age 31 on 2026-12-01, minimum 12 (date of birth 1995-05-23)"
+APP-73851,TEXT,area_open,pass,area is open
+APP-73851,TEXT,availability,pass,best overlap 180 min with the area's open slots
+APP-73851,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-74638,PRINT3D,age,pass,"age 44 on 2026-12-01, minimum 12 (date of birth 1982-11-02)"
+APP-74638,PRINT3D,area_open,pass,area is open
+APP-74638,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-74638,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-76235,ELEC,age,pass,"age 36 on 2026-12-01, minimum 12 (date of birth 1990-05-14)"
+APP-76235,ELEC,area_open,pass,area is open
+APP-76235,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-76235,ELEC,induction,fail,no induction for this area; IND-ELEC needed
+APP-76235,WOOD,age,pass,"age 36 on 2026-12-01, minimum 16 (date of birth 1990-05-14)"
+APP-76235,WOOD,area_open,pass,area is open
+APP-76235,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-76235,WOOD,induction,pass,IND-WOOD completed 2026-04-13
+APP-76261,ELEC,age,pass,"age 43 on 2026-12-01, minimum 12 (date of birth 1983-06-02)"
+APP-76261,ELEC,area_open,pass,area is open
+APP-76261,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-76261,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-76574,ELEC,age,pass,"age 30 on 2026-12-01, minimum 12 (date of birth 1996-08-05)"
+APP-76574,ELEC,area_open,pass,area is open
+APP-76574,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-76574,ELEC,induction,pass,IND-ELEC completed 2026-03-13
+APP-77431,ELEC,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-11-02)"
+APP-77431,ELEC,area_open,pass,area is open
+APP-77431,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-77431,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-77995,ELEC,age,pass,"age 42 on 2026-12-01, minimum 12 (date of birth 1984-07-03)"
+APP-77995,ELEC,area_open,pass,area is open
+APP-77995,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-77995,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-79759,ELEC,age,pass,"age 55 on 2026-12-01, minimum 12 (date of birth 1971-03-03)"
+APP-79759,ELEC,area_open,pass,area is open
+APP-79759,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-79759,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-80491,WOOD,age,pass,"age 52 on 2026-12-01, minimum 16 (date of birth 1974-03-31)"
+APP-80491,WOOD,area_open,pass,area is open
+APP-80491,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-80491,WOOD,induction,pass,IND-WOOD completed 2026-04-23
+APP-80764,METAL,age,pass,"age 54 on 2026-12-01, minimum 18 (date of birth 1972-02-20)"
+APP-80764,METAL,area_open,pass,area is open
+APP-80764,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-80764,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-81625,ELEC,age,pass,"age 54 on 2026-12-01, minimum 12 (date of birth 1972-07-02)"
+APP-81625,ELEC,area_open,pass,area is open
+APP-81625,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-81625,ELEC,induction,pass,IND-ELEC completed 2026-09-28
+APP-81625,WOOD,age,pass,"age 54 on 2026-12-01, minimum 16 (date of birth 1972-07-02)"
+APP-81625,WOOD,area_open,pass,area is open
+APP-81625,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-81625,WOOD,induction,fail,no induction for this area; IND-WOOD needed
+APP-82705,TEXT,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-06-10)"
+APP-82705,TEXT,area_open,pass,area is open
+APP-82705,TEXT,availability,pass,best overlap 120 min with the area's open slots
+APP-82705,TEXT,induction,fail,no induction on record; IND-TEXT needed
+APP-82732,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-05-31)"
+APP-82732,ELEC,area_open,pass,area is open
+APP-82732,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-82732,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-83421,ELEC,age,pass,"age 52 on 2026-12-01, minimum 12 (date of birth 1974-02-18)"
+APP-83421,ELEC,area_open,pass,area is open
+APP-83421,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-83421,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-83421,METAL,age,pass,"age 52 on 2026-12-01, minimum 18 (date of birth 1974-02-18)"
+APP-83421,METAL,area_open,pass,area is open
+APP-83421,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-83421,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-83491,PRINT3D,age,pass,"age 50 on 2026-12-01, minimum 12 (date of birth 1976-09-04)"
+APP-83491,PRINT3D,area_open,pass,area is open
+APP-83491,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-83491,PRINT3D,induction,pass,IND-PRINT completed 2026-02-03
+APP-83531,PRINT3D,age,pass,"age 27 on 2026-12-01, minimum 12 (date of birth 1999-08-09)"
+APP-83531,PRINT3D,area_open,pass,area is open
+APP-83531,PRINT3D,availability,pass,best overlap 90 min with the area's open slots
+APP-83531,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-84154,PRINT3D,age,pass,"age 34 on 2026-12-01, minimum 12 (date of birth 1992-02-07)"
+APP-84154,PRINT3D,area_open,pass,area is open
+APP-84154,PRINT3D,availability,pass,best overlap 60 min with the area's open slots
+APP-84154,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-84327,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-07-10)"
+APP-84327,ELEC,area_open,pass,area is open
+APP-84327,ELEC,availability,pass,best overlap 60 min with the area's open slots
+APP-84327,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-84327,METAL,age,pass,"age 23 on 2026-12-01, minimum 18 (date of birth 2003-07-10)"
+APP-84327,METAL,area_open,pass,area is open
+APP-84327,METAL,availability,pass,best overlap 90 min with the area's open slots
+APP-84327,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-84400,WOOD,age,pass,"age 21 on 2026-12-01, minimum 16 (date of birth 2005-03-15)"
+APP-84400,WOOD,area_open,pass,area is open
+APP-84400,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-84400,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-85552,ELEC,age,pass,"age 23 on 2026-12-01, minimum 12 (date of birth 2003-04-22)"
+APP-85552,ELEC,area_open,pass,area is open
+APP-85552,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-85552,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-86459,METAL,age,pass,"age 29 on 2026-12-01, minimum 18 (date of birth 1997-08-21)"
+APP-86459,METAL,area_open,pass,area is open
+APP-86459,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-86459,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-86729,WOOD,age,pass,"age 17 on 2026-12-01, minimum 16 (date of birth 2009-11-05); under 18, no guardian details on file"
+APP-86729,WOOD,area_open,pass,area is open
+APP-86729,WOOD,availability,pass,best overlap 150 min with the area's open slots
+APP-86729,WOOD,induction,pass,IND-WOOD completed 2026-02-18
+APP-87068,ELEC,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-04-20)"
+APP-87068,ELEC,area_open,pass,area is open
+APP-87068,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-87068,ELEC,induction,pass,IND-ELEC completed 2026-10-07
+APP-88973,TEXT,age,pass,"age 51 on 2026-12-01, minimum 12 (date of birth 1975-11-01)"
+APP-88973,TEXT,area_open,pass,area is open
+APP-88973,TEXT,availability,pass,best overlap 90 min with the area's open slots
+APP-88973,TEXT,induction,pass,IND-TEXT completed 2026-11-01
+APP-89201,ELEC,age,pass,"age 49 on 2026-12-01, minimum 12 (date of birth 1977-07-27)"
+APP-89201,ELEC,area_open,pass,area is open
+APP-89201,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-89201,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-89616,LASER,area_open,fail,area status is 'closed'; closed until 2027-02-15 (Closed for renovation. Not taking new people.)
+APP-89734,ELEC,age,pass,"age 26 on 2026-12-01, minimum 12 (date of birth 2000-02-18)"
+APP-89734,ELEC,area_open,pass,area is open
+APP-89734,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-89734,ELEC,induction,pass,IND-ELEC completed 2026-07-02
+APP-90006,WOOD,age,pass,"age 47 on 2026-12-01, minimum 16 (date of birth 1979-06-24)"
+APP-90006,WOOD,area_open,pass,area is open
+APP-90006,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-90006,WOOD,induction,pass,IND-WOOD completed 2026-03-11
+APP-90261,ELEC,age,pass,"age 53 on 2026-12-01, minimum 12 (date of birth 1973-10-04)"
+APP-90261,ELEC,area_open,pass,area is open
+APP-90261,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-90261,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-90272,ELEC,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-02-16)"
+APP-90272,ELEC,area_open,pass,area is open
+APP-90272,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-90272,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-91680,METAL,age,pass,"age 38 on 2026-12-01, minimum 18 (date of birth 1988-05-28)"
+APP-91680,METAL,area_open,pass,area is open
+APP-91680,METAL,availability,pass,best overlap 90 min with the area's open slots
+APP-91680,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-91732,ELEC,age,pass,"age 27 on 2026-12-01, minimum 12 (date of birth 1999-09-22)"
+APP-91732,ELEC,area_open,pass,area is open
+APP-91732,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-91732,ELEC,induction,fail,no induction for this area; IND-ELEC needed
+APP-91732,WOOD,age,pass,"age 27 on 2026-12-01, minimum 16 (date of birth 1999-09-22)"
+APP-91732,WOOD,area_open,pass,area is open
+APP-91732,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-91732,WOOD,induction,pass,IND-WOOD completed 2026-08-20
+APP-91888,ELEC,age,pass,"age 48 on 2026-12-01, minimum 12 (date of birth 1978-07-31)"
+APP-91888,ELEC,area_open,pass,area is open
+APP-91888,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-91888,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-91888,METAL,age,pass,"age 48 on 2026-12-01, minimum 18 (date of birth 1978-07-31)"
+APP-91888,METAL,area_open,pass,area is open
+APP-91888,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-91888,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-92177,METAL,age,pass,"age 24 on 2026-12-01, minimum 18 (date of birth 2002-10-06)"
+APP-92177,METAL,area_open,pass,area is open
+APP-92177,METAL,availability,pass,best overlap 150 min with the area's open slots
+APP-92177,METAL,induction,fail,no induction for this area; IND-METAL needed
+APP-92177,TEXT,age,pass,"age 24 on 2026-12-01, minimum 12 (date of birth 2002-10-06)"
+APP-92177,TEXT,area_open,pass,area is open
+APP-92177,TEXT,availability,pass,best overlap 180 min with the area's open slots
+APP-92177,TEXT,induction,pass,IND-TEXT completed 2026-11-08
+APP-92448,PRINT3D,age,pass,"age 42 on 2026-12-01, minimum 12 (date of birth 1984-08-18)"
+APP-92448,PRINT3D,area_open,pass,area is open
+APP-92448,PRINT3D,availability,pass,best overlap 150 min with the area's open slots
+APP-92448,PRINT3D,induction,pass,IND-PRINT completed 2026-06-20
+APP-92448,TEXT,age,pass,"age 42 on 2026-12-01, minimum 12 (date of birth 1984-08-18)"
+APP-92448,TEXT,area_open,pass,area is open
+APP-92448,TEXT,availability,pass,best overlap 150 min with the area's open slots
+APP-92448,TEXT,induction,pass,IND-TEXT completed 2026-10-31
+APP-92817,ELEC,age,pass,"age 13 on 2026-12-01, minimum 12 (date of birth 2013-09-29); under 16, guardian details on file"
+APP-92817,ELEC,area_open,pass,area is open
+APP-92817,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-92817,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-95184,WOOD,age,pass,"age 22 on 2026-12-01, minimum 16 (date of birth 2004-08-23)"
+APP-95184,WOOD,area_open,pass,area is open
+APP-95184,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-95184,WOOD,induction,pass,IND-WOOD completed 2026-05-25
+APP-95288,ELEC,age,pass,"age 42 on 2026-12-01, minimum 12 (date of birth 1984-05-27)"
+APP-95288,ELEC,area_open,pass,area is open
+APP-95288,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-95288,ELEC,induction,pass,IND-ELEC completed 2026-08-11
+APP-96104,WOOD,age,pass,"age 31 on 2026-12-01, minimum 16 (date of birth 1995-10-27)"
+APP-96104,WOOD,area_open,pass,area is open
+APP-96104,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-96104,WOOD,induction,pass,IND-WOOD completed 2026-11-03
+APP-96180,ELEC,age,pass,"age 29 on 2026-12-01, minimum 12 (date of birth 1997-05-11)"
+APP-96180,ELEC,area_open,pass,area is open
+APP-96180,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-96180,ELEC,induction,pass,IND-ELEC completed 2026-07-31
+APP-96233,ELEC,age,pass,"age 50 on 2026-12-01, minimum 12 (date of birth 1976-02-06)"
+APP-96233,ELEC,area_open,pass,area is open
+APP-96233,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-96233,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-96792,ELEC,age,pass,"age 32 on 2026-12-01, minimum 12 (date of birth 1994-08-23)"
+APP-96792,ELEC,area_open,pass,area is open
+APP-96792,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-96792,ELEC,induction,pass,IND-ELEC completed 2026-11-07
+APP-96973,METAL,age,pass,"age 38 on 2026-12-01, minimum 18 (date of birth 1988-02-28)"
+APP-96973,METAL,area_open,pass,area is open
+APP-96973,METAL,availability,pass,best overlap 120 min with the area's open slots
+APP-96973,METAL,induction,fail,no induction on record; IND-METAL needed
+APP-97163,WOOD,age,pass,"age 34 on 2026-12-01, minimum 16 (date of birth 1992-10-29)"
+APP-97163,WOOD,area_open,pass,area is open
+APP-97163,WOOD,availability,pass,best overlap 180 min with the area's open slots
+APP-97163,WOOD,induction,pass,IND-WOOD completed 2026-01-17
+APP-97537,ELEC,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-08-19)"
+APP-97537,ELEC,area_open,pass,area is open
+APP-97537,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-97537,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-97537,PRINT3D,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-08-19)"
+APP-97537,PRINT3D,area_open,pass,area is open
+APP-97537,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-97537,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-97737,ELEC,age,pass,"age 37 on 2026-12-01, minimum 12 (date of birth 1989-09-11)"
+APP-97737,ELEC,area_open,pass,area is open
+APP-97737,ELEC,availability,pass,best overlap 180 min with the area's open slots
+APP-97737,ELEC,induction,fail,"IND-ELEC completed 2025-11-28, older than 12 months (valid until 2025-12-01)"
+APP-98719,PRINT3D,age,pass,"age 40 on 2026-12-01, minimum 12 (date of birth 1986-07-26)"
+APP-98719,PRINT3D,area_open,pass,area is open
+APP-98719,PRINT3D,availability,pass,best overlap 90 min with the area's open slots
+APP-98719,PRINT3D,induction,pass,IND-PRINT completed 2026-05-06
+APP-98719,WOOD,age,pass,"age 40 on 2026-12-01, minimum 16 (date of birth 1986-07-26)"
+APP-98719,WOOD,area_open,pass,area is open
+APP-98719,WOOD,availability,pass,best overlap 90 min with the area's open slots
+APP-98719,WOOD,induction,fail,no induction for this area; IND-WOOD needed
+APP-98754,ELEC,age,pass,"age 41 on 2026-12-01, minimum 12 (date of birth 1985-08-10)"
+APP-98754,ELEC,area_open,pass,area is open
+APP-98754,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-98754,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-98944,PRINT3D,age,pass,"age 30 on 2026-12-01, minimum 12 (date of birth 1996-03-13)"
+APP-98944,PRINT3D,area_open,pass,area is open
+APP-98944,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-98944,PRINT3D,induction,pass,IND-PRINT completed 2026-04-04
+APP-99001,PRINT3D,age,pass,"age 44 on 2026-12-01, minimum 12 (date of birth 1982-03-11)"
+APP-99001,PRINT3D,area_open,pass,area is open
+APP-99001,PRINT3D,availability,pass,best overlap 120 min with the area's open slots
+APP-99001,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-99048,PRINT3D,age,pass,"age 21 on 2026-12-01, minimum 12 (date of birth 2005-10-08)"
+APP-99048,PRINT3D,area_open,pass,area is open
+APP-99048,PRINT3D,availability,pass,best overlap 150 min with the area's open slots
+APP-99048,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-99048,WOOD,age,pass,"age 21 on 2026-12-01, minimum 16 (date of birth 2005-10-08)"
+APP-99048,WOOD,area_open,pass,area is open
+APP-99048,WOOD,availability,pass,best overlap 120 min with the area's open slots
+APP-99048,WOOD,induction,fail,no induction on record; IND-WOOD needed
+APP-99196,ELEC,age,pass,"age 45 on 2026-12-01, minimum 12 (date of birth 1981-11-01)"
+APP-99196,ELEC,area_open,pass,area is open
+APP-99196,ELEC,availability,pass,best overlap 90 min with the area's open slots
+APP-99196,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-99248,ELEC,age,pass,"age 38 on 2026-12-01, minimum 12 (date of birth 1988-08-20)"
+APP-99248,ELEC,area_open,pass,area is open
+APP-99248,ELEC,availability,pass,best overlap 120 min with the area's open slots
+APP-99248,ELEC,induction,pass,IND-ELEC completed 2026-04-03
+APP-99362,PRINT3D,age,pass,"age 47 on 2026-12-01, minimum 12 (date of birth 1979-07-01)"
+APP-99362,PRINT3D,area_open,pass,area is open
+APP-99362,PRINT3D,availability,pass,best overlap 180 min with the area's open slots
+APP-99362,PRINT3D,induction,fail,no induction on record; IND-PRINT needed
+APP-99743,ELEC,age,pass,"age 40 on 2026-12-01, minimum 12 (date of birth 1986-03-26)"
+APP-99743,ELEC,area_open,pass,area is open
+APP-99743,ELEC,availability,pass,best overlap 150 min with the area's open slots
+APP-99743,ELEC,induction,fail,no induction on record; IND-ELEC needed
+APP-99743,METAL,age,pass,"age 40 on 2026-12-01, minimum 18 (date of birth 1986-03-26)"
+APP-99743,METAL,area_open,pass,area is open
+APP-99743,METAL,availability,pass,best overlap 180 min with the area's open slots
+APP-99743,METAL,induction,fail,no induction on record; IND-METAL needed

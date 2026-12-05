@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# runtime state (the reviewer's decisions database)
+var/
+*.db
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+.DS_Store
+.vscode/
+.idea/
